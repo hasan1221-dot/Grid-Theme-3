@@ -1,0 +1,17 @@
+.ota{
+    border: 1px solid #000;
+    height: 500px;
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-auto-rows: minmax(150, 1fr);
+    grid-template-rows: repeat(2, 150px);
+    justify-content: center;
+    align-content: center;
+    align-items: end;
+}
+.kataklar{
+    border: 1px solid #000;
+}
+.katak-1{
+    height: 100px;
+}
